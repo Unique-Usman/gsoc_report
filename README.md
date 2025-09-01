@@ -1,8 +1,9 @@
 # Google Summer of Code 2025 - Final Project Report
 
-**Project Title:** Modular Containerized Pipeline for Medical Image Processing  
-**Student:** [Your Name]  
-**Organization:** [Organization Name]  
+**Project Title:** Dockerized Data Processing Pipeline for Medical Imaging
+**Student:** Usman Akinyemi
+**Organization:** [Open Science Initiative for Perfusion Imaging (OSIPI)](https://osipi.ismrm.org/)
+**Project Pull Request:** https://github.com/OSIPI/TF2.4_IVIM-MRI_CodeCollection/pull/112
 **Mentors:**
 
 - Eric Peterson ([LinkedIn](https://www.linkedin.com/in/etpeterson/))
@@ -242,9 +243,9 @@ The system requires:
 3. **Platform Deployment**: Deploy through Kaapana extension mechanism
 4. **Workflow Activation**: Enable workflow in project management interface
 
-The complete installation process is documented in the [Installation Guide](INSTALL_KAAPANA.md) and [Workflow Installation](INSTALL_WORKFLOW.md).
+The complete installation process is documented in the [Workflow Installation](https://github.com/Unique-Usman/TF2.4_IVIM-MRI_CodeCollection/blob/usman/kaapana_ivim_osipi/kaapana_ivim_osipi/INSTALL_WORKFLOW.md).
 
-## Usage and Impact
+## Usage and Impact [Usage Docs](https://github.com/Unique-Usman/TF2.4_IVIM-MRI_CodeCollection/blob/usman/kaapana_ivim_osipi/kaapana_ivim_osipi/README.md)
 
 ### Target Users
 
@@ -350,8 +351,6 @@ Throughout the project, I ensured comprehensive documentation:
 
 ## Future Enhancements
 
-### Planned Extensions
-
 1. Improve the code implementation and reduce repeated codes.
 2. Do multiple and comprehensive testing.
 
@@ -437,10 +436,10 @@ The successful completion of my project demonstrates the potential for open-sour
 
 **Repository Links:**
 
-- Installation Guide: [INSTALL_KAAPANA.md](INSTALL_KAAPANA.md)
-- Workflow Installation: [INSTALL_WORKFLOW.md](INSTALL_WORKFLOW.md)
-- User Guide: [README.md](README.md)
-- Technical Documentation: [TECHNICAL.md](TECHNICAL.md)
+- Kaapana Installation Guide: [INSTALL_KAAPANA.md](https://github.com/Unique-Usman/TF2.4_IVIM-MRI_CodeCollection/blob/usman/kaapana_ivim_osipi/kaapana_ivim_osipi/INSTALL_KAAPANA.md)
+- Workflow Installation: [INSTALL_WORKFLOW.md](https://github.com/Unique-Usman/TF2.4_IVIM-MRI_CodeCollection/blob/usman/kaapana_ivim_osipi/kaapana_ivim_osipi/INSTALL_WORKFLOW.md)
+- User Guide: [README.md](https://github.com/Unique-Usman/TF2.4_IVIM-MRI_CodeCollection/blob/usman/kaapana_ivim_osipi/kaapana_ivim_osipi/README.md)
+- Technical Documentation: [TECHNICAL.md](https://github.com/Unique-Usman/TF2.4_IVIM-MRI_CodeCollection/blob/usman/kaapana_ivim_osipi/kaapana_ivim_osipi/TECHNICAL.md)
 
 **Acknowledgments:**
 Special thanks to my mentors Eric Peterson and Luis Torres for their invaluable guidance and expertise throughout this project. Gratitude to the OSIPI Task Force 2.4 for standardized algorithm implementations, the Kaapana development team for platform support, and the Google Summer of Code program for enabling this impactful project. Additional appreciation to the open-source medical imaging community for feedback, testing, and collaborative development support.
